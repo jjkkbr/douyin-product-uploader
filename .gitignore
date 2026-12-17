@@ -1,0 +1,14 @@
+# Local project notes and temporary extraction files
+prompt.txt
+work/
+
+# Local credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Archives and local build output
+*.zip
+dist/
+build/
